@@ -1,4 +1,0 @@
-Name: Srinu
-Course: CSE
-College: St Mary's Engineering College
-Learning: Python Exception Handling
